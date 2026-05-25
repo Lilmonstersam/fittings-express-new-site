@@ -1,4 +1,4 @@
-// Fittings Express — form interactions
+// Fittings Express - form interactions
 // Multi-select chips + emergency callout toggle.
 
 (function () {
@@ -50,7 +50,7 @@
       const btn = form.querySelector('[type="submit"]');
       if (btn) {
         const original = btn.textContent;
-        btn.textContent = 'Mockup — form not wired';
+        btn.textContent = 'Mockup - form not wired';
         btn.disabled = true;
         setTimeout(() => {
           btn.textContent = original;

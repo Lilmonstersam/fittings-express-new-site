@@ -1,4 +1,4 @@
-// Fittings Express — header navigation behaviour
+// Fittings Express - header navigation behaviour
 // Mega menu (desktop) + mobile drawer with focus trap.
 
 (function () {

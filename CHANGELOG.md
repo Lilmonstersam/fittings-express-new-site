@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.1.0] — 2026-05-15
+## [0.1.0]  -  2026-05-15
 
 ### Added
 - Unified site header (utility bar + sticky main header) with mega menu and persistent **Request a Quote** + **Book a Service** CTAs
@@ -13,7 +13,7 @@
 
 ### Changed
 - Replaced the WordPress Slider Revolution carousel with a single static hero
-- Sampled brand blue from the live logo SVG (`#0072BB`) — overrides the placeholder `#0A4A8F` from the brief
+- Sampled brand blue from the live logo SVG (`#0072BB`)  -  overrides the placeholder `#0A4A8F` from the brief
 
 ### Removed
 - WordPress-era duplicate category tiles on the homepage
