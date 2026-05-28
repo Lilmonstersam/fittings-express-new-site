@@ -312,6 +312,18 @@
         }
       });
     });
+
+    // Mobile sidebar categories toggle
+    const toggleBtn = document.querySelector('.sidebar-nav__toggle');
+    const menu = document.getElementById('sidebar-menu');
+    if (toggleBtn && menu && !toggleBtn.dataset.toggleBound) {
+      toggleBtn.dataset.toggleBound = 'true';
+      toggleBtn.addEventListener('click', () => {
+        const isActive = toggleBtn.classList.toggle('is-active');
+        toggleBtn.setAttribute('aria-expanded', isActive);
+        menu.classList.toggle('is-visible', isActive);
+      });
+    }
   }
 
   // Initialize
