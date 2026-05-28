@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Request a Quote  -  Fittings Express</title>
-<meta name="description" content="Tell us what you're after  -  compressors, airline installations, bulk fittings  -  and we'll come back with a price. Brisbane-based, 20+ years' experience.">
+<meta name="description" content="Tell us what you're after  -  compressors, airline installations, bulk fittings  -  and we'll come back with a price. Brisbane-based, 25+ years' experience.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
@@ -266,6 +266,8 @@
           <textarea id="q-message" name="message" rows="5" placeholder="Application, environment, existing setup, anything else we should know."></textarea>
         </div>
 
+        <textarea name="cart_items_serialized" style="display:none;"></textarea>
+
         <div class="form__submit">
           <p class="legal">We'll only use these details to respond to your enquiry.</p>
           <button class="btn btn-primary btn--lg" type="submit">Send my quote request</button>
@@ -273,6 +275,8 @@
       </form>
 
       <aside class="form-aside">
+        <div class="quote-cart-items-container" style="margin-bottom: var(--space-5);"></div>
+
         <div class="form-aside__box">
           <h3>Prefer to talk?</h3>
           <p class="contact-line" style="margin-bottom: 4px;"><a href="tel:0738810883">(07) 3881 0883</a></p>
@@ -338,6 +342,7 @@
 
 <script src="../assets/js/nav.js" defer></script>
 <script src="../assets/js/forms.js" defer></script>
+<script src="../assets/js/cart.js" defer></script>
 
 </body>
 </html>

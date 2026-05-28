@@ -248,26 +248,8 @@
             <input id="s-date" name="date" type="date">
           </div>
           <div>
-            <label id="loc-label">Where?</label>
-            <div class="radio-group" role="radiogroup" aria-labelledby="loc-label" style="margin-top: 12px;">
-              <label><input type="radio" name="location" value="on-site" checked> On site</label>
-              <label><input type="radio" name="location" value="in-store"> In our workshop</label>
-            </div>
-          </div>
-        </div>
-
-        <div class="form__row">
-          <div class="checkbox-row">
-            <input type="checkbox" id="emergency" name="emergency">
-            <div>
-              <label for="emergency" style="margin-bottom: 4px;">Is this a 24/7 emergency?</label>
-              <p class="hint">Tick if your compressor is down right now and you need a same-day callout.</p>
-            </div>
-          </div>
-          <div class="emergency-callout" role="alert">
-            <strong>For fastest response, call us now:</strong>
-            <a href="tel:0738810883">(07) 3881 0883</a><br>
-            <span style="font-size: 0.875rem; color: var(--grey-700);">Submitting the form is fine but a phone call beats it for emergencies.</span>
+            <label for="s-location">Location</label>
+            <input id="s-location" name="location" type="text" placeholder="Type your suburb...">
           </div>
         </div>
 
@@ -291,7 +273,7 @@
         <div class="form-aside__box">
           <h3>What's included</h3>
           <ul>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Free loan compressor during repair</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Free loan compressor during repair (T&amp;Cs apply)</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Genuine OEM parts</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Written report on every service</li>
             <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Warranty-compliant servicing</li>
@@ -348,6 +330,7 @@
 
 <script src="../assets/js/nav.js" defer></script>
 <script src="../assets/js/forms.js" defer></script>
+<script src="../assets/js/cart.js" defer></script>
 
 </body>
 </html>
