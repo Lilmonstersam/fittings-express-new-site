@@ -1660,13 +1660,13 @@ p { margin: 0 0 var(--space-4) 0; }
 /* ---------- Product Detail Page ---------- */
 .pdp-layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--space-8);
   align-items: start;
 }
 @media (max-width: 899px) {
   .pdp-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-5);
   }
 }
@@ -1786,6 +1786,12 @@ p { margin: 0 0 var(--space-4) 0; }
   align-items: center;
   margin-bottom: var(--space-4);
 }
+@media (max-width: 480px) {
+  .pdp-cart__row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
 .pdp-cart__qty {
   display: flex;
   align-items: center;
@@ -1793,6 +1799,12 @@ p { margin: 0 0 var(--space-4) 0; }
   border-radius: var(--radius-input);
   overflow: hidden;
   background: var(--white);
+}
+@media (max-width: 480px) {
+  .pdp-cart__qty {
+    width: 100%;
+    justify-content: space-between;
+  }
 }
 .pdp-cart__qty button {
   width: 44px;
@@ -1810,6 +1822,12 @@ p { margin: 0 0 var(--space-4) 0; }
   transition: background 0.15s var(--ease);
 }
 .pdp-cart__qty button:hover { background: var(--grey-100); }
+@media (max-width: 480px) {
+  .pdp-cart__qty button {
+    flex: 1;
+    height: 48px;
+  }
+}
 .pdp-cart__qty input {
   width: 52px;
   height: 44px;
@@ -1821,6 +1839,13 @@ p { margin: 0 0 var(--space-4) 0; }
   font-weight: 600;
   font-family: inherit;
   color: var(--slate);
+}
+@media (max-width: 480px) {
+  .pdp-cart__qty input {
+    flex: 2;
+    width: auto;
+    height: 48px;
+  }
 }
 .pdp-cart__qty input:focus { outline: none; }
 .pdp-cart__add {
@@ -2001,14 +2026,14 @@ p { margin: 0 0 var(--space-4) 0; }
 /* ---------- Two-Column Shop Layout & Sidebar Navigation ---------- */
 .shop-layout {
   display: grid;
-  grid-template-columns: 280px 1fr;
+  grid-template-columns: 280px minmax(0, 1fr);
   gap: var(--space-8);
   align-items: start;
   margin-top: var(--space-4);
 }
 @media (max-width: 991px) {
   .shop-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-6);
   }
 }
