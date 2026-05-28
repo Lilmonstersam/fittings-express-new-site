@@ -2310,17 +2310,17 @@ p { margin: 0 0 var(--space-4) 0; }
 /* ---------- Mobile Header & Sidebar Nav Adjustments ---------- */
 .header__phone-mobile {
   display: none;
-  background: var(--brand-blue);
-  color: var(--white);
-  width: 40px;
-  height: 40px;
+  background: transparent;
+  color: var(--brand-blue);
+  width: 44px;
+  height: 44px;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
   transition: background-color 0.2s var(--ease);
 }
 .header__phone-mobile:hover {
-  background: var(--brand-blue-dark);
+  background: var(--grey-100);
 }
 
 .sidebar-nav__toggle {
